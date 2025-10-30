@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur d'Unités</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="logo.svg" alt="Logo" style="width: 60px; height: 60px; margin-bottom: 15px;">
+            <h1><i class="fas fa-exchange-alt"></i> Convertisseur d'Unités</h1>
+            <p class="subtitle">Convertissez facilement vos mesures</p>
+        </header>
+
+        <main>
+            <div class="converter-section">
+                <select id="categorySelect" onchange="changeCategory()">
+                    <option value="length">Longueur</option>
+                    <option value="weight">Poids</option>
+                    <option value="temperature">Température</option>
+                    <option value="volume">Volume</option>
+                </select>
+
+                <div class="conversion-box" id="conversionBox">
+                    <!-- Les inputs de conversion apparaîtront ici -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
